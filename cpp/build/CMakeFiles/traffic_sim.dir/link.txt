@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/traffic_sim.dir/link.d CMakeFiles/traffic_sim.dir/main.cpp.o -o traffic_sim

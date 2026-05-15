@@ -1,0 +1,3 @@
+/home/george/traffic/cpp/build/CMakeFiles/traffic_sim.dir
+/home/george/traffic/cpp/build/CMakeFiles/edit_cache.dir
+/home/george/traffic/cpp/build/CMakeFiles/rebuild_cache.dir
